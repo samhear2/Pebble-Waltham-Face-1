@@ -1,0 +1,59 @@
+{
+  "name": "waltham_field_face",
+  "author": "MakeAwesomeHappen",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Waltham Field Face",
+    "uuid": "e1658fcf-4683-492b-aea6-b142c9d9fba7",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "capabilities": [ "health" ],
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "png",
+          "name": "IMAGE_DIAL",
+          "file": "images/waltham_dial.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_HEART",
+          "file": "images/heart_icon.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_NIGHT_CAP",
+          "file": "images/night_cap.png"
+        }
+        ,
+        {
+          "type": "png",
+          "name": "IMAGE_HOUR_HAND",
+          "file": "images/hour_hand.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_MINUTE_HAND",
+          "file": "images/minute_hand.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_SECOND_HAND",
+          "file": "images/second_hand.png"
+        }
+      ]
+    }
+  }
+}

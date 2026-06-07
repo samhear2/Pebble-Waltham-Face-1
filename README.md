@@ -35,3 +35,4 @@ set `pebble.watchapp.watchface` to `true` in `package.json`.
 
 Full SDK docs, tutorials, and API reference: <https://developer.repebble.com>
 # Pebble-Waltham-Face-1
+# Pebble-Waltham-Face-1
